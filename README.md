@@ -27,7 +27,6 @@ I'm **Santiago Miguel Parra Marín**, a passionate developer with an innate curi
 - Building intelligent data-driven solutions
 
 <details>
-## 🛠 Technical Skills
 
 ### **Data Science & AI**
 - Data Analysis & Visualization
