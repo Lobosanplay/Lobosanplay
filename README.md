@@ -26,29 +26,6 @@ I'm **Santiago Miguel Parra Marín**, a passionate developer with an innate curi
 - Exploring transformative potential of **AI and Machine Learning**
 - Building intelligent data-driven solutions
 
-<details>
-
-### **Data Science & AI**
-- Data Analysis & Visualization
-- Machine Learning & Deep Learning
-- Python Development & Scripting
-- AI Model Development
-
-### **Software Development**
-- Full-Stack Development
-- API Design & Development
-- Database Management
-- Testing & Automation
-
-### **Development Tools & Practices**
-- Agile Methodologies
-- RESTful API Development
-- Responsive Web Design
-- Code Optimization & Debugging
-- Software Architecture Patterns
-- CI/CD Pipelines
-</details>
-
 <div align="center">
   <b>💡 Always learning, always building</b>
   <b>Transforming data into solutions</b>
