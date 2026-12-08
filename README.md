@@ -21,11 +21,6 @@ Here are some ideas to get you started:
 
 I'm **Santiago Miguel Parra Marín**, a passionate developer with an innate curiosity for understanding technology's core mechanisms. My journey focuses on transforming raw data into impactful solutions through the power of Data Science and Artificial Intelligence.
 
-**🎯 Current Focus**
-- Advancing specialization in **Data Science**
-- Exploring transformative potential of **AI and Machine Learning**
-- Building intelligent data-driven solutions
-
 <div align="center">
   <b>💡 Always learning, always building</b>
   <b>Transforming data into solutions</b>
