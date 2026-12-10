@@ -1,14 +1,4 @@
 
-<!--
-**Lobosanplay/Lobosanplay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on profesional develoment
-- 🌱 I’m currently learning foundations of data analysis
-- 🤔 I’m looking for help with search work and profesiona experience
-- 📫 How to reach me: [Portafolio](https://santiago-parra.vercel.app/)
--->
 <div align="center">
  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&duration=3000&pause=1000&color=F7F7F7&center=true&repeat=false&width=435&lines=Welcome+to+my+GitHub+profile!%F0%9F%91%8B%F0%9F%8F%BB;%C2%A1Welcome+to+my+GitHub+profile!%F0%9F%91%8B%F0%9F%8F%BB" alt="Typing SVG" />
 </div>
